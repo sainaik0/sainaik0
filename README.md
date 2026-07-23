@@ -25,7 +25,7 @@ I'm a passionate and detail-oriented **Full Stack Web Developer** and Computer S
 
 - 🔭 **Currently Working:** Frontend Web Developer Intern at **Aanantatech Stravira LLP**, crafting responsive & high-performance UIs using **React.js**, **Next.js**, and **Tailwind CSS**.
 - 🎓 **Education:** Pursuing **MCA** at Mumbai University (2025–2027) | **B.Sc Computer Science** graduate from SPPU (First Class with Distinction).
-- 🏆 **Achievement:** Completed the **Electronic Arts (EA) Virtual Internship Program** on Forage (Feature Design, C++ Class Diagrams, and Codebase Optimization).
+- 🏆 **Achievement:** Completed the **Full stack developer Internship Program** on AanantaTech Stravira LLP.
 - 💡 **Core Expertise:** Modern Frontend Architectures, RESTful APIs, State Management, Database Modeling, and Clean Code Practices.
 - ⚡ **Fun Fact:** Driven by ☕ 500+ cups of tea and 30+ completed web projects!
 
