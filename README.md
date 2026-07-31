@@ -3,7 +3,7 @@
   <!-- Header Banner -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,24,36&height=220&section=header&text=Hi%20there,%20I'm%20Sai%20Naik%20👋&fontSize=42&fontColor=ffffff&animation=twinkling" width="100%" alt="Header Banner" />
 
-  ### 💫 MERN Full Stack Developer | Frontend Developer Intern | MCA Candidate
+  ### MERN Full Stack Developer | Frontend Developer Intern | MCA Candidate
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainaik30/)
   [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sainaik0)
