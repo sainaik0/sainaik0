@@ -9,7 +9,6 @@
   [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sainaik0)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sainaik3008@gmail.com)
   [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/sai_naik_3)
-  [![Contact Form](https://img.shields.io/badge/Contact_Me-%234285F4.svg?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/uLaTShUKXraAvHJ77)
 
   <br />
 
