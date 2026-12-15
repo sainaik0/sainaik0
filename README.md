@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Sai Naik, frontend developer" />
+<img src="https://raw.githubusercontent.com/sainaik0/sainaik0/main/assets/banner.svg" width="100%" alt="Sai Naik, frontend developer" />
 
 <br />
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
+<img src="https://raw.githubusercontent.com/sainaik0/sainaik0/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
 
 <br />
 
-<img src="assets/fish-tank.svg" width="100%" alt="Contribution fish tank" />
+<img src="https://raw.githubusercontent.com/sainaik0/sainaik0/main/assets/fish-tank.svg" width="100%" alt="Contribution fish tank" />
 
 <br />
 
@@ -128,45 +128,4 @@ Frontend web developer with hands-on experience building responsive web applicat
 ## 🎓 Education & Certification
 
 | Qualification | Institute | Duration | CGPA |
-| :-- | :-- | :-- | :-: |
-| **Master of Computer Applications (MCA)** | VIVA Institute of Technology, Mumbai University | Sept 2025 – June 2027 (pursuing) | 8.1 |
-| **Bachelor of Computer Science (BCS)** | R.N.C. Arts, J.D.B. Commerce & N.S.C. Science College, Nashik Road | Sept 2022 – June 2025 | 7.44 |
-| **Industry-Ready Certificate in MERN Stack Development** | NxtWave | | |
-
-```mermaid
-timeline
-    title Academic & Professional Journey
-    2022 - 2025 : BCS, R.N.C. Arts, J.D.B. Commerce & N.S.C. Science College
-    2025 - 2027 : MCA, VIVA Institute of Technology (Mumbai University)
-    Feb 2026 - Oct 2026 : Frontend Web Developer Intern, Aanantatech Stravira LLP
-                        : React.js, Next.js, TypeScript, Tailwind CSS
-```
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sainaik0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sainaik0&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Top Languages" />
-
-<br />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=sainaik0&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-Have an opportunity or a project in mind? I'd love to hear about it.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainaik30/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sainaik3008@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sai_naik_3)
-
-</div>
+| :-- | :-- | :-- |
