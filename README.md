@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sainaik0/sainaik0/main/assets/banner.svg" width="100%" alt="Sai Naik, frontend developer" />
+<img src="https://raw.githubusercontent.com/sainaik0/sainaik0/main/assets/banner.svg" width="100%" padding="16px" alt="Sai Naik, frontend developer" />
 
 <br />
 
