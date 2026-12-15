@@ -1,0 +1,31 @@
+name: Refresh contribution city
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+
+      - name: Regenerate contribution city
+        run: python3 scripts/generate_profile_art.py
+
+      - name: Publish updated city
+        run: |
+          if git diff --quiet -- assets/contribution-city.svg; then
+            echo "Contribution city is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg
+          git commit -m "Refresh contribution city"
+          git push
