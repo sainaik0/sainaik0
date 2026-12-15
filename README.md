@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sai%20Naik&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=MERN%20Stack%20%7C%20Frontend%20Developer&descSize=20&descAlignY=58" width="100%" alt="Sai Naik - MERN Stack and Frontend Developer" />
+<img src="assets/banner.svg" width="100%" alt="Sai Naik, frontend developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=61DAFB&center=true&vCenter=true&width=640&lines=Frontend+Developer+%7C+React+%26+Next.js;React.js+%7C+Next.js+%7C+TypeScript+%7C+Tailwind+CSS;MERN+Stack+Certified+%7C+MCA+Candidate;Building+clean%2C+reusable+web+interfaces" alt="Typing SVG" />
+<br />
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
+
+<br />
+
+<img src="assets/fish-tank.svg" width="100%" alt="Contribution fish tank" />
 
 <br />
 
@@ -162,7 +168,5 @@ Have an opportunity or a project in mind? I'd love to hear about it.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainaik30/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sainaik3008@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sai_naik_3)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
