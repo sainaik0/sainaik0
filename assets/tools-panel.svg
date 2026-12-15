@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210" role="img" aria-labelledby="title description">
+  <title id="title">Tools</title>
+  <desc id="description">React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, Express, MongoDB, and Git.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset="1" stop-color="#10283a"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10293b"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>
+  </defs>
+  <rect width="600" height="176" rx="24" fill="url(#background)"/>
+  <rect x="18" y="18" width="564" height="174" rx="18" fill="url(#panel)" stroke="#22d3ee" stroke-opacity=".3"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="38" y="50" fill="#effbff" font-size="14" font-weight="700">TOOLS I REACH FOR</text>
+    <g fill="#0b2232" stroke="#22d3ee" stroke-opacity=".55">
+      <rect x="38" y="68" width="72" height="29" rx="14"/>
+      <rect x="118" y="68" width="92" height="29" rx="14"/>
+      <rect x="218" y="68" width="122" height="29" rx="14"/>
+      <rect x="348" y="68" width="126" height="29" rx="14"/>
+      <rect x="38" y="108" width="136" height="29" rx="14"/>
+      <rect x="182" y="108" width="78" height="29" rx="14"/>
+      <rect x="268" y="108" width="62" height="29" rx="14"/>
+      <rect x="338" y="108" width="96" height="29" rx="14"/>
+      <rect x="442" y="108" width="100" height="29" rx="14"/>
+      <rect x="38" y="148" width="114" height="29" rx="14"/>
+      <rect x="160" y="148" width="68" height="29" rx="14"/>
+    </g>
+    <g fill="#cffafe" font-size="13" font-weight="600" text-anchor="middle">
+      <text x="74" y="87">React</text>
+      <text x="164" y="87">Next.js</text>
+      <text x="279" y="87">TypeScript</text>
+      <text x="411" y="87">JavaScript</text>
+      <text x="106" y="127">Tailwind CSS</text>
+      <text x="221" y="127">HTML</text>
+      <text x="299" y="127">CSS</text>
+      <text x="386" y="127">Node.js</text>
+      <text x="492" y="127">Express</text>
+      <text x="95" y="167">MongoDB</text>
+      <text x="194" y="167">Git</text>
+    </g>
+  </g>
+</svg>

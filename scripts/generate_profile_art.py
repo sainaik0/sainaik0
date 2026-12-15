@@ -12,20 +12,20 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "contribution-city.svg"
 USERNAME = "sainaik0"
-WIDTH = 1360
-HEIGHT = 500
-START_X = 620
-START_Y = 205
-STEP_X = 12
-STEP_Y = 22
-CELL_W = 9
-CELL_H = 18
+WIDTH = 600
+HEIGHT = 560
+START_X = 48
+START_Y = 300
+STEP_X = 10
+STEP_Y = 25
+CELL_W = 7
+CELL_H = 14
 COLORS = {
-    0: "#172d3d",
-    1: "#39b8a2",
-    2: "#59d58f",
-    3: "#a2ed84",
-    4: "#e5f88c",
+    0: "#0b2232",
+    1: "#155e75",
+    2: "#0891b2",
+    3: "#22d3ee",
+    4: "#a5f3fc",
 }
 
 
@@ -146,33 +146,33 @@ def render(
     route = longest_empty_route(start, today, grid_start, contributions)
 
     parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title description">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="{HEIGHT}" viewBox="0 0 600 {HEIGHT}" role="img" aria-labelledby="title description">',
         "<title id=\"title\">Sai Naik's contribution city</title>",
         "<desc id=\"description\">A 3D contribution calendar for the last 365 days. The animated fish swims only through zero-contribution days.</desc>",
         "<defs>",
-        '<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="0.55" stop-color="#111c35"/><stop offset="1" stop-color="#211832"/></linearGradient>',
-        '<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#132640"/><stop offset="1" stop-color="#20203c"/></linearGradient>',
-        '<linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51e0c1"/><stop offset="1" stop-color="#90f2a5"/></linearGradient>',
+        '<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset=".55" stop-color="#0b2031"/><stop offset="1" stop-color="#10283a"/></linearGradient>',
+        '<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10293b"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>',
         '<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
         "</defs>",
         f'<rect width="{WIDTH}" height="{HEIGHT}" rx="28" fill="url(#background)"/>',
-        '<circle cx="1270" cy="50" r="95" fill="#6a5af9" opacity=".08"/>',
-        '<circle cx="390" cy="440" r="150" fill="#49d6bc" opacity=".045"/>',
-        svg_text(42, 48, "SAI NAIK  /  CONTRIBUTION CITY", 14, "#9ab1ce", 700),
-        svg_text(42, 78, "A year of small things, built up.", 24, "#f2f6ff", 650),
-        f'<rect x="40" y="104" width="324" height="340" rx="22" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".09"/>',
-        svg_text(66, 143, "THE LAST 365 DAYS", 12, "#8ea4c3", 700),
-        svg_text(66, 210, f"{total:,}", 58, "#ffffff", 700),
-        svg_text(68, 238, "contributions", 15, "#9eb2cc"),
-        '<path d="M66 260H338" stroke="#ffffff" stroke-opacity=".11"/>',
-        svg_text(66, 295, f"{active_days}", 25, "#62dfbb", 700),
-        svg_text(112, 295, "active days", 14, "#a9bad0"),
-        svg_text(66, 335, f"{best_streak}", 25, "#c2a6ff", 700),
-        svg_text(112, 335, "best active-day streak", 14, "#a9bad0"),
-        svg_text(66, 405, f"Updated {today.isoformat()} · UTC", 12, "#7589a6"),
-        '<rect x="390" y="104" width="932" height="340" rx="22" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".09"/>',
-        svg_text(422, 140, "THE CITY", 13, "#e4ecfb", 700),
-        svg_text(520, 140, f"{columns} weeks · each tower is a day", 12, "#8ea4c3"),
+        '<circle cx="545" cy="50" r="88" fill="#22d3ee" opacity=".08"/>',
+        '<circle cx="45" cy="530" r="100" fill="#22d3ee" opacity=".045"/>',
+        svg_text(30, 36, "SAI NAIK  /  CONTRIBUTION CITY", 12, "#a5d9e7", 700),
+        svg_text(30, 62, "A year of small things, built up.", 19, "#f2faff", 650),
+        '<rect x="24" y="78" width="552" height="104" rx="18" fill="url(#panel)" stroke="#67e8f9" stroke-opacity=".2"/>',
+        svg_text(44, 104, "THE LAST 365 DAYS", 10, "#9dc1d0", 700),
+        svg_text(44, 154, f"{total:,}", 42, "#f2faff", 700),
+        svg_text(44, 172, "contributions", 10, "#9dc1d0"),
+        '<path d="M202 101V160" stroke="#67e8f9" stroke-opacity=".18"/>',
+        svg_text(224, 135, f"{active_days}", 24, "#67e8f9", 700),
+        svg_text(224, 158, "active days", 11, "#b2c7d4"),
+        '<path d="M368 101V160" stroke="#67e8f9" stroke-opacity=".18"/>',
+        svg_text(390, 135, f"{best_streak}", 24, "#67e8f9", 700),
+        svg_text(390, 158, "best active-day streak", 11, "#b2c7d4"),
+        svg_text(450, 172, f"Updated {today.isoformat()} UTC", 9, "#7795a8"),
+        '<rect x="24" y="194" width="552" height="342" rx="18" fill="url(#panel)" stroke="#67e8f9" stroke-opacity=".2"/>',
+        svg_text(44, 222, "THE CITY", 11, "#e4f7fc", 700),
+        svg_text(126, 222, f"{columns} weeks · each tower is a day", 10, "#9dc1d0"),
     ]
 
     month_labels: set[tuple[int, str]] = set()
@@ -187,24 +187,24 @@ def render(
         count, level = contributions[day]
         if count == 0:
             parts.append(
-                f'<rect x="{x}" y="{y}" width="{CELL_W}" height="{CELL_H}" rx="3" '
-                'fill="#0b182a" stroke="#2c425c" stroke-width=".8"/>'
+                f'<rect x="{x}" y="{y}" width="{CELL_W}" height="{CELL_H}" rx="2.5" '
+                'fill="#081724" stroke="#1b4358" stroke-width=".8"/>'
             )
         else:
             height = 5 + min(level, 4) * 5
             color = COLORS.get(level, COLORS[4])
             parts.extend(
                 [
-                    f'<path d="M{x} {y}h{CELL_W}l3 3v{CELL_H}l-3 -3z" fill="#0a1525" opacity=".9"/>',
-                    f'<path d="M{x + CELL_W} {y}l3 3v{CELL_H}l-3 -3z" fill="#0d1b2b"/>',
+                    f'<path d="M{x} {y}h{CELL_W}l2 2v{CELL_H}l-2 -2z" fill="#071521" opacity=".9"/>',
+                    f'<path d="M{x + CELL_W} {y}l2 2v{CELL_H}l-2 -2z" fill="#0b1d2b"/>',
                     f'<rect x="{x}" y="{y - height}" width="{CELL_W}" height="{height}" rx="2.5" fill="{color}"/>',
-                    f'<path d="M{x + CELL_W} {y - height}l3 3v{height}l-3 -3z" fill="#287c73"/>',
-                    f'<path d="M{x} {y - height}h{CELL_W}l3 3h-{CELL_W}z" fill="#c6f6b2" opacity=".4"/>',
+                    f'<path d="M{x + CELL_W} {y - height}l2 2v{height}l-2 -2z" fill="#0e7490"/>',
+                    f'<path d="M{x} {y - height}h{CELL_W}l2 2h-{CELL_W}z" fill="#cffafe" opacity=".42"/>',
                 ]
             )
 
     for week, label in sorted(month_labels):
-        parts.append(svg_text(START_X + week * STEP_X, 168, label, 9, "#7186a1", 600))
+        parts.append(svg_text(START_X + week * STEP_X, 270, label, 8, "#82aabd", 600))
 
     if route:
         points = []
@@ -216,12 +216,12 @@ def render(
             for index, (x, y) in enumerate(points)
         )
         fish_x, fish_y = points[0]
-        parts.append(f'<path d="{route_path}" fill="none" stroke="#55d6d1" stroke-width="1.5" stroke-dasharray="2 4" opacity=".35"/>')
+        parts.append(f'<path d="{route_path}" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="2 4" opacity=".4"/>')
         fish = (
             '<g transform="translate(-7,-4)" filter="url(#glow)">'
-            '<path d="M1 4C4 0 11 0 14 4C11 8 4 8 1 4Z" fill="#68e8d0"/>'
-            '<path d="M2 4L-2 1V7Z" fill="#a2f5dd"/>'
-            '<circle cx="11" cy="3" r="0.8" fill="#102037"/>'
+            '<path d="M1 4C4 0 11 0 14 4C11 8 4 8 1 4Z" fill="#22d3ee"/>'
+            '<path d="M2 4L-2 1V7Z" fill="#a5f3fc"/>'
+            '<circle cx="11" cy="3" r="0.8" fill="#08202c"/>'
             "</g>"
         )
         if len(points) > 1:
@@ -237,18 +237,18 @@ def render(
             )
         else:
             parts.append(f'<g transform="translate({fish_x:g} {fish_y:g})">{fish}</g>')
-        route_label = "Fish lane: 0-contribution days only"
+        route_label = "Fish lane: zero-contribution days only"
     else:
-        route_label = "No empty days yet — fish is taking a breather."
+        route_label = "No empty days yet — the fish is taking a breather."
 
     parts.extend(
         [
-            svg_text(422, 410, route_label, 11, "#7bded1"),
-            svg_text(422, 432, "Quiet days stay quiet. The fish never touches a tower.", 10, "#7186a1"),
-            '<circle cx="1218" cy="420" r="4" fill="#172d3d" stroke="#2c425c"/>',
-            svg_text(1228, 424, "quiet", 9, "#8ea4c3"),
-            '<circle cx="1276" cy="420" r="4" fill="#59d58f"/>',
-            svg_text(1286, 424, "active", 9, "#8ea4c3"),
+            svg_text(44, 492, route_label, 10, "#67e8f9"),
+            svg_text(44, 512, "Quiet days stay quiet. The fish never touches a tower.", 9, "#82aabd"),
+            '<circle cx="457" cy="516" r="4" fill="#081724" stroke="#1b4358"/>',
+            svg_text(467, 520, "quiet", 8, "#9dc1d0"),
+            '<circle cx="520" cy="516" r="4" fill="#22d3ee"/>',
+            svg_text(530, 520, "active", 8, "#9dc1d0"),
             "</svg>",
         ]
     )

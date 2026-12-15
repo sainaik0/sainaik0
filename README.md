@@ -6,9 +6,11 @@
 
 Building thoughtful interfaces, one small improvement at a time.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sainaik30/)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sainaik3008@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/sai_naik_3)
+![Open to frontend roles](assets/open-to-frontend-roles.svg)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/sainaik30/)
+[![Portfolio](assets/portfolio.svg)](https://sai-naik.netlify.app)
+[![Email](assets/email.svg)](mailto:sainaik3008@gmail.com)
+[![Instagram](assets/instagram.svg)](https://instagram.com/sai_naik_3)
 
 <img src="assets/contribution-city.svg" alt="A 3D city of my GitHub contributions, with contribution stats and a fish swimming only through empty days" width="100%" />
 
@@ -16,35 +18,29 @@ Building thoughtful interfaces, one small improvement at a time.
 
 ## A little about me
 
-I'm a frontend developer who enjoys turning ideas into responsive, reusable web experiences. I work mainly with **React, Next.js, TypeScript, and Tailwind CSS**, and I'm pursuing an MCA at VIVA Institute of Technology. I previously interned as a Frontend Web Developer at Aanantatech Stravira LLP.
+Frontend developer with **10 months of experience** as an intern at **Aanantatech Stravira LLP**, pursuing an **MCA at VIVA Institute of Technology**. I turn ideas into responsive, reusable web experiences.
 
-## Things I've built
+📍 Mumbai, India
+
+## Featured projects
+
+- [**Jobby-App**](https://github.com/sainaik0/Jobby-App) — Job Discription App
+- [**Enhancement-of-IPL-Dashboard-App**](https://github.com/sainaik0/Enhancement-of-IPL-Dashboard-App) — The goal of this enhancement project is to understand the existing IPL Dashboard code, and add the given functionalities within the existing IPL Dashboard code. Your existing IPL Dashboard app, which you have developed, allows users to view a list of IPL teams.
+- [**Enhancement-of-Movie-Database-App**](https://github.com/sainaik0/Enhancement-of-Movie-Database-App) — The goal of this enhancement project is to understand the existing Movie Database code, and add the given functionalities within the existing Movie Database code. Your existing Movie Database app, which you have developed, allows users to view a list of movies on various pages, such as Upcoming, Popular, and Top Rated.
+- [**Enhancement-of-Restaurant-App**](https://github.com/sainaik0/Enhancement-of-Restaurant-App) — The goal of this enhancement project is to understand the existing Restaurant code, and add the given functionalities within the existing Restaurant code.
 
 <div align="center">
-<img src="assets/featured-projects.svg" alt="Four featured projects: Jobby App, IPL Dashboard, Movie Database, and Restaurant App" width="100%" />
+<img src="assets/featured-projects.svg" alt="Featured GitHub repositories: Jobby-App, Enhancement-of-IPL-Dashboard-App, Enhancement-of-Movie-Database-App, and Enhancement-of-Restaurant-App" width="100%" />
 </div>
 
-| Project | What it is |
-| :-- | :-- |
-| [**Jobby-App**](https://github.com/sainaik0/Jobby-App) | A job discovery app for browsing and finding roles. |
-| [**Enhancement-of-IPL-Dashboard-App**](https://github.com/sainaik0/Enhancement-of-IPL-Dashboard-App) | An enhanced dashboard for exploring IPL teams and match details. |
-| [**Enhancement-of-Movie-Database-App**](https://github.com/sainaik0/Enhancement-of-Movie-Database-App) | A movie browser for upcoming, popular, and top-rated titles. |
-| [**Enhancement-of-Restaurant-App**](https://github.com/sainaik0/Enhancement-of-Restaurant-App) | A restaurant discovery and browsing experience. |
+## Tools
 
-## Tools I reach for
-
-`React` · `Next.js` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `HTML` · `CSS` · `Node.js` · `Express` · `MongoDB` · `Git`
-
-## Outside the code
-
-- 🎓 MCA candidate at VIVA Institute of Technology, Mumbai University
-- 📜 Industry-Ready Certificate in MERN Stack Development (NxtWave)
-- 📍 Mumbai, India
+<div align="center">
+<img src="assets/tools-panel.svg" alt="Tools: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Node.js, Express, MongoDB, and Git" width="100%" />
+</div>
 
 <div align="center">
 
-### Let's make something useful.
-
-[LinkedIn](https://www.linkedin.com/in/sainaik30/) · [Email](mailto:sainaik3008@gmail.com) · [Instagram](https://instagram.com/sai_naik_3)
+Let's make something useful.
 
 </div>

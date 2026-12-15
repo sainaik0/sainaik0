@@ -1,46 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="296" viewBox="0 0 1280 296" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title description">
   <title id="title">Featured projects</title>
-  <desc id="description">Four dark gradient cards for a job discovery app, IPL dashboard, movie database, and restaurant app.</desc>
+  <desc id="description">Links to Jobby-App, Enhancement-of-IPL-Dashboard-App, Enhancement-of-Movie-Database-App, and Enhancement-of-Restaurant-App.</desc>
   <defs>
-    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091322"/><stop offset="1" stop-color="#17172d"/></linearGradient>
-    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#122b3b"/><stop offset="1" stop-color="#14213c"/></linearGradient>
-    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18263d"/><stop offset="1" stop-color="#202044"/></linearGradient>
-    <linearGradient id="card3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172a3a"/><stop offset="1" stop-color="#1b2140"/></linearGradient>
-    <linearGradient id="card4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13283b"/><stop offset="1" stop-color="#211d3c"/></linearGradient>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset="1" stop-color="#10283a"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10293b"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>
   </defs>
-  <rect width="1280" height="296" rx="24" fill="url(#back)"/>
+  <rect width="600" height="340" rx="24" fill="url(#background)"/>
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <g>
-      <rect x="16" y="16" width="612" height="122" rx="18" fill="url(#card1)" stroke="#61ddc1" stroke-opacity=".28"/>
-      <circle cx="61" cy="76" r="24" fill="#61ddc1" fill-opacity=".12"/>
-      <text x="61" y="83" text-anchor="middle" fill="#75ead1" font-size="21" font-weight="700">01</text>
-      <text x="101" y="66" fill="#f3f6ff" font-size="21" font-weight="700">Jobby-App</text>
-      <text x="101" y="94" fill="#9db0ca" font-size="14">Find a role. Explore what’s next.</text>
-      <text x="589" y="80" text-anchor="end" fill="#61ddc1" font-size="18">↗</text>
-    </g>
-    <g>
-      <rect x="652" y="16" width="612" height="122" rx="18" fill="url(#card2)" stroke="#9e8aff" stroke-opacity=".3"/>
-      <circle cx="697" cy="76" r="24" fill="#9e8aff" fill-opacity=".13"/>
-      <text x="697" y="83" text-anchor="middle" fill="#b5a6ff" font-size="21" font-weight="700">02</text>
-      <text x="737" y="66" fill="#f3f6ff" font-size="19" font-weight="700">IPL Dashboard</text>
-      <text x="737" y="94" fill="#9db0ca" font-size="14">Teams, matches, and cricket stats.</text>
-      <text x="1225" y="80" text-anchor="end" fill="#b5a6ff" font-size="18">↗</text>
-    </g>
-    <g>
-      <rect x="16" y="158" width="612" height="122" rx="18" fill="url(#card3)" stroke="#ff9d87" stroke-opacity=".28"/>
-      <circle cx="61" cy="218" r="24" fill="#ff9d87" fill-opacity=".12"/>
-      <text x="61" y="225" text-anchor="middle" fill="#ffad98" font-size="21" font-weight="700">03</text>
-      <text x="101" y="208" fill="#f3f6ff" font-size="19" font-weight="700">Movie Database</text>
-      <text x="101" y="236" fill="#9db0ca" font-size="14">Browse popular, upcoming, and top-rated films.</text>
-      <text x="589" y="222" text-anchor="end" fill="#ffad98" font-size="18">↗</text>
-    </g>
-    <g>
-      <rect x="652" y="158" width="612" height="122" rx="18" fill="url(#card4)" stroke="#f4cb70" stroke-opacity=".28"/>
-      <circle cx="697" cy="218" r="24" fill="#f4cb70" fill-opacity=".12"/>
-      <text x="697" y="225" text-anchor="middle" fill="#f4d786" font-size="21" font-weight="700">04</text>
-      <text x="737" y="208" fill="#f3f6ff" font-size="19" font-weight="700">Restaurant App</text>
-      <text x="737" y="236" fill="#9db0ca" font-size="14">Discover places and decide what’s for dinner.</text>
-      <text x="1225" y="222" text-anchor="end" fill="#f4d786" font-size="18">↗</text>
-    </g>
+    <a href="https://github.com/sainaik0/Jobby-App">
+      <rect x="18" y="18" width="276" height="144" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-opacity=".5"/>
+      <circle cx="50" cy="52" r="17" fill="#22d3ee" fill-opacity=".16"/>
+      <text x="50" y="57" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">01</text>
+      <text x="76" y="57" fill="#effbff" font-size="16" font-weight="700">Jobby-App</text>
+      <text x="38" y="133" fill="#67e8f9" font-size="11" font-weight="600">OPEN REPOSITORY ↗</text>
+    </a>
+    <a href="https://github.com/sainaik0/Enhancement-of-IPL-Dashboard-App">
+      <rect x="306" y="18" width="276" height="144" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-opacity=".5"/>
+      <circle cx="338" cy="52" r="17" fill="#22d3ee" fill-opacity=".16"/>
+      <text x="338" y="57" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">02</text>
+      <text x="364" y="50" fill="#effbff" font-size="13" font-weight="700">Enhancement-of-</text>
+      <text x="364" y="67" fill="#effbff" font-size="13" font-weight="700">IPL-Dashboard-App</text>
+      <text x="326" y="133" fill="#67e8f9" font-size="11" font-weight="600">OPEN REPOSITORY ↗</text>
+    </a>
+    <a href="https://github.com/sainaik0/Enhancement-of-Movie-Database-App">
+      <rect x="18" y="178" width="276" height="144" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-opacity=".5"/>
+      <circle cx="50" cy="212" r="17" fill="#22d3ee" fill-opacity=".16"/>
+      <text x="50" y="217" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">03</text>
+      <text x="76" y="208" fill="#effbff" font-size="12" font-weight="700">Enhancement-of-Movie-</text>
+      <text x="76" y="225" fill="#effbff" font-size="12" font-weight="700">Database-App</text>
+      <text x="38" y="293" fill="#67e8f9" font-size="11" font-weight="600">OPEN REPOSITORY ↗</text>
+    </a>
+    <a href="https://github.com/sainaik0/Enhancement-of-Restaurant-App">
+      <rect x="306" y="178" width="276" height="144" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-opacity=".5"/>
+      <circle cx="338" cy="212" r="17" fill="#22d3ee" fill-opacity=".16"/>
+      <text x="338" y="217" text-anchor="middle" fill="#67e8f9" font-size="13" font-weight="700">04</text>
+      <text x="364" y="208" fill="#effbff" font-size="12" font-weight="700">Enhancement-of-</text>
+      <text x="364" y="225" fill="#effbff" font-size="12" font-weight="700">Restaurant-App</text>
+      <text x="326" y="293" fill="#67e8f9" font-size="11" font-weight="600">OPEN REPOSITORY ↗</text>
+    </a>
   </g>
 </svg>
