@@ -14,10 +14,10 @@
 <text x="42" y="78" fill="#f2f6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="650">A year of small things, built up.</text>
 <rect x="40" y="104" width="324" height="340" rx="22" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".09"/>
 <text x="66" y="143" fill="#8ea4c3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">THE LAST 365 DAYS</text>
-<text x="66" y="210" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">9</text>
+<text x="66" y="210" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">10</text>
 <text x="68" y="238" fill="#9eb2cc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="400">contributions</text>
 <path d="M66 260H338" stroke="#ffffff" stroke-opacity=".11"/>
-<text x="66" y="295" fill="#62dfbb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">6</text>
+<text x="66" y="295" fill="#62dfbb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">7</text>
 <text x="112" y="295" fill="#a9bad0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">active days</text>
 <text x="66" y="335" fill="#c2a6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="700">2</text>
 <text x="112" y="335" fill="#a9bad0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">best active-day streak</text>
@@ -413,7 +413,11 @@
 <rect x="1232" y="337" width="9" height="18" rx="3" fill="#0b182a" stroke="#2c425c" stroke-width=".8"/>
 <rect x="1244" y="205" width="9" height="18" rx="3" fill="#0b182a" stroke="#2c425c" stroke-width=".8"/>
 <rect x="1244" y="227" width="9" height="18" rx="3" fill="#0b182a" stroke="#2c425c" stroke-width=".8"/>
-<rect x="1244" y="249" width="9" height="18" rx="3" fill="#0b182a" stroke="#2c425c" stroke-width=".8"/>
+<path d="M1244 249h9l3 3v18l-3 -3z" fill="#0a1525" opacity=".9"/>
+<path d="M1253 249l3 3v18l-3 -3z" fill="#0d1b2b"/>
+<rect x="1244" y="224" width="9" height="25" rx="2.5" fill="#e5f88c"/>
+<path d="M1253 224l3 3v25l-3 -3z" fill="#287c73"/>
+<path d="M1244 224h9l3 3h-9z" fill="#c6f6b2" opacity=".4"/>
 <text x="620" y="168" fill="#7186a1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600">DEC</text>
 <text x="644" y="168" fill="#7186a1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600">JAN</text>
 <text x="704" y="168" fill="#7186a1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600">FEB</text>
